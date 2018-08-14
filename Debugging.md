@@ -24,7 +24,7 @@
 6. List modules (verify pty.node is loaded):
 
    ```
-   lm #
+   lm
    ```
 
 7. Reload symbols:
