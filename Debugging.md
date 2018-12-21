@@ -1,5 +1,7 @@
 ## Windows
 
+Before building make sure you set environment variable `NODE_PTY_DEBUG` to 1 to trigger a debug build.
+
 1. Download WinDbg: https://www.microsoft.com/en-us/p/windbg-preview/9pgjgd53tn86?rtc=1&activetab=pivot%3Aoverviewtab
 2. Build and run `WinDbgX.exe node .\examples\fork\index.js`
 3. One time setup to set paths:
