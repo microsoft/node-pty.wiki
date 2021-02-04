@@ -1,4 +1,4 @@
-### Updating `node-pty` in vscode
+### Releasing`node-pty` in vscode
 1. Within your `node-pty` folder run:
 ```
 git pull
